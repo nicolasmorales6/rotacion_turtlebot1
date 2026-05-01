@@ -1,0 +1,15 @@
+# Goal
+string type        # "linear" o "rotate"
+float32 value
+
+---
+
+# Result
+bool success
+string message
+
+---
+
+# Feedback
+float32 progress
+string status
